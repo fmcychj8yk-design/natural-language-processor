@@ -1,0 +1,8 @@
+runtime: python311
+entrypoint: functions-framework --target=process_with_gemini --debug
+
+env: standard
+
+env_variables:
+  GCP_REGION: "us-central1"
+  MODEL_ID: "gemini-1.0-pro-001"
